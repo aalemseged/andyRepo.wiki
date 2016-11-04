@@ -1,4 +1,4 @@
-Install NTP
+## Install NTP
 
 Because it acts as a certificate authority for agent nodes, the Puppet master server must maintain accurate system time to avoid potential problems when it issues agent certificates--certificates can appear to be expired if there are time discrepancies. We will use Network Time Protocol (NTP) for this purpose.
 
@@ -35,7 +35,7 @@ Start NTP to add the new time servers:
 
 Now that our server is keeping accurate time, let's install the Puppet Server software.
 
-Install Puppet Server
+## Install Puppet Server
 
 Puppet Server is the software that runs on the Puppet master server. It is the component that will push configurations to your other servers, which will be running the Puppet agent software.
 
@@ -51,7 +51,7 @@ Install the puppetserver package:
 
 Puppet Server is now installed on your master server, but it is not running yet.
 
-Configure Memory Allocation
+## Configure Memory Allocation
 
 By default, Puppet Server is configured to use 2 GB of RAM. You should customize this setting based on how much free memory your master server has, and how many agent nodes it will manage.
 
