@@ -11,3 +11,4 @@
 * HPC benmarking
 * Use of infiniband
 * AOB
+* https://ju-ict.slack.com/downloads/instructions/linux
