@@ -19,9 +19,8 @@ Now that the Puppet agent is installed, start it with this command:
 
 
     sudo apt-get update
-    sudo apt-get install puppet-agent
+    sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true
 
-sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true
 
 The first time you run the Puppet agent, it generates an SSL certificate and sends a signing request to the Puppet master. After the Puppet master signs the agent's certificate, it will be able to communicate with and control the agent node.
 
