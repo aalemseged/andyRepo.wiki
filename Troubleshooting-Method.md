@@ -8,7 +8,7 @@ Error: Could not request certificate: Connection refused - connect(2) for "puppe
  
     
  * It's a very common issue if your master installation did not go successful or you haven't started puppet master.
-      * So we have to heck if 8140 port is listening on master.
+      * So we have to check if 8140 port is listening on master.
         
                * netstat -nap | grep 8140
 
@@ -31,4 +31,20 @@ Error: Could not request certificate: Connection refused - connect(2) for "puppe
 
 
 
-Error: ping: sendmsg: Operation not permitted
+* Error: ping: sendmsg: Operation not permitted
+
+           * root@server1# ping: sendmsg: Operation not permitted
+           * root@server1# ping: sendmsg: Operation not permitted
+* Solution:
+           
+           * root@server1:~$ sudo iptables -P INPUT ACCEPT
+           * root@server1:~$ sudo iptables -P OUTPUT ACCEPT
+           * root@server1:~$ sudo iptables -P FORWARD ACCEPT
+           * root@server1:~$ sudo service iptables restart
+ OR
+
+* you can use:
+    
+           * iptables --flush 
+
+ So this command deletes all your firewall rules and it also remove firewall related problems.
