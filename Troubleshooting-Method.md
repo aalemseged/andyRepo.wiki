@@ -29,3 +29,6 @@ Error: Could not request certificate: Connection refused - connect(2) for "puppe
                *  puppet resource service puppetserver enable=true
 
 
+
+
+Error: ping: sendmsg: Operation not permitted
