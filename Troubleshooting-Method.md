@@ -1,12 +1,16 @@
 
   
 
-############################### Troubleshooting-Method ()################################################
+          ############ Troubleshooting-Method ######
+ 
+
+Error: Could not request certificate: Connection refused - connect(2) for "puppet" port 8140
+ 
     
  * It's a very common issue if your master installation did not go successful or you haven't started puppet master.
       * So we have to heck if 8140 port is listening on master.
         
-           netstat -nap | grep 8140
+               * netstat -nap | grep 8140
 
 
 
