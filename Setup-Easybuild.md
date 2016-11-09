@@ -17,9 +17,10 @@ $ python -V
 $ python -c "import setuptools; print setuptools.__version__" 
 
 * 1.1.6
+
 $ module --version
 
-1. Modules based on Lua: Version 6.4.1  2016-06-04 08:48 
+* Modules based on Lua: Version 6.4.1  2016-06-04 08:48 
 * by Robert McLay mclay@tacc.utexas.edu
 
 $ which lmod || echo "'lmod' not found"
