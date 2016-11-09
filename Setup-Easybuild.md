@@ -7,3 +7,27 @@ requirements
 - an environment modules tool, providing the 'module' command; 
   Lmod is recommended, see https://github.com/TACC/Lmod  
 - either $LMOD_CMD must be defined, or the module command binary ('lmod') must be available via $PATH
+
+## Final Output
+
+$ python -V 
+
+* Python 2.7.10
+
+$ python -c "import setuptools; print setuptools.__version__" 
+
+* 1.1.6
+$ module --version
+
+1. Modules based on Lua: Version 6.4.1  2016-06-04 08:48 
+* by Robert McLay mclay@tacc.utexas.edu
+
+$ which lmod || echo "'lmod' not found"
+
+* /Users/kehoste/.lmod/lmod/6.4.1/libexec/lmod
+
+$ echo $LMOD_CMD
+
+* /Users/kehoste/.lmod/lmod/6.4.1/libexec/lmod
+
+# EasyBuild requirements OK!
