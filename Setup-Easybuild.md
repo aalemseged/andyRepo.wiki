@@ -1,6 +1,6 @@
 ## How to install EasyBuild on centos
 
-## Introduction
+### Introduction
 
 EasyBuild is a software build and installation framework that allows you to manage (scientific) software on High Performance Computing (HPC) systems in an efficient way. It is motivated by the need for a tool that combines the following features:
 
@@ -31,7 +31,7 @@ Some key features of EasyBuild:
 
 Take a look at our HUST‘14 workshop paper Modern Scientific Software Management Using EasyBuild and Lmod ([download PDF here](http://hpcugent.github.io/easybuild/files/hust14_paper.pdf)) and use that as a reference in case you present academic work mentioning EasyBuild.
 
-## Requirements
+### Requirements
 
 STEP 0: check EasyBuild requirements -- http://easybuild.readthedocs.io/en/latest/Installation.html
 requirements 
@@ -43,7 +43,7 @@ requirements
   Lmod is recommended, see https://github.com/TACC/Lmod  
 - either $LMOD_CMD must be defined, or the module command binary ('lmod') must be available via $PATH
 
-## Final Output
+### Final Output
 
 $ python -V 
 
@@ -66,4 +66,4 @@ $ echo $LMOD_CMD
 
 * /Users/kehoste/.lmod/lmod/6.4.1/libexec/lmod
 
-# EasyBuild requirements OK!
+****EasyBuild requirements OK!
