@@ -67,3 +67,31 @@ To make a long story short, this is the commands we need to execute:
 > export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
 
 **Tip**: Add these line in .bashrc file, that way they’ll be executed every time we log in. 
+
+### Lmod
+
+Step 1: Download and unpack the latest available Lmod version, Lmod-6.1.tar.bz2 at the time of writing.
+
+> tar xfvj Lmod-6.1.tar.bz2 && cd Lmod-6.1
+
+Step 2: Configure, build and install Lmod build, in a custom prefix:
+
+> ./configure --prefix=$HOME && make install
+
+Step 3: Update $PATH so lmod is available (put this in your .bashrc):
+
+> export PATH=$HOME/lmod/6.1/libexec:$PATH
+
+Optionally, give it a spin:
+
+> $ lmod --version
+
+   Modules based on Lua: Version 6.1  2016-02-05 16:31
+       by Robert McLay mclay@tacc.utexas.edu
+
+Step 4: Define module function to use lmod (optional for use with EasyBuild):
+
+> source $HOME/lmod/6.1/init/bash
+
+> export LMOD_CMD=$HOME/lmod/6.1/libexec/lmod
+
