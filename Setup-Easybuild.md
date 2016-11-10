@@ -1,4 +1,4 @@
-# How to install EasyBuild on centos
+## How to install EasyBuild on centos
 
 ## Introduction
 
