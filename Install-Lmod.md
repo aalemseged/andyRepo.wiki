@@ -19,9 +19,14 @@ Step 3: Make sure the lua binary is available in your $PATH (only required when 
 Optionally, check whether the lua binary indeed doesn’t link to any unexpected readline or ncurses libraries:
 
 >$ ldd $HOME/lua/bin/lua
-        linux-vdso.so.1 (0x00007fffad7ff000)
-        libm.so.6 => /lib64/libm.so.6 (0x00007ff9914db000)
-        libdl.so.2 => /lib64/libdl.so.2 (0x00007ff9912d7000)
-        libc.so.6 => /lib64/libc.so.6 (0x00007ff990f2a000)
-        /lib64/ld-linux-x86-64.so.2 (0x00007ff9917d9000)
+        
+       > linux-vdso.so.1 (0x00007fffad7ff000)
+        
+       > libm.so.6 => /lib64/libm.so.6 (0x00007ff9914db000)
+       
+       > libdl.so.2 => /lib64/libdl.so.2 (0x00007ff9912d7000)
+        
+       > libc.so.6 => /lib64/libc.so.6 (0x00007ff990f2a000)
+        
+       > /lib64/ld-linux-x86-64.so.2 (0x00007ff9917d9000)
 
