@@ -25,4 +25,4 @@ Note that on some older systems (noted on Debian 6 and CentOS 5 installations), 
 > wget --no-check-certificate https://bootstrap.pypa.io/ez_setup.py
 > python ez_setup.py --insecure
 
-**Next:** [Install Environment Modules Tool](https://github.com/aalemseged/andyRepo/wiki/Install-Lmod)
+**Next Step:** [Install Environment Modules Tool](https://github.com/aalemseged/andyRepo/wiki/Install-Lmod)
