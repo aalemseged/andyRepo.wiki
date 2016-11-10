@@ -86,9 +86,16 @@ Optionally, give it a spin:
 
 > $ lmod --version
 
-> Modules based on Lua: Version 6.1  2016-02-05 16:31
+Pick a location where you will install Tcl. It should be a directory you have write permissions on. My suggestion would be to use something like $HOME/.local/Tcl.
 
-  > by Robert McLay mclay@tacc.utexas.edu
+Go to the unix subdirectory of the unpacked Tcl directory, and run the configure script using the --prefix option:
+
+cd tcl8.5.15/unix
+./configure --prefix=$HOME/.local/Tcl
+
+If you’re building Tcl and environment modules on Mac, you should run configure in the tcl8.5.15/macosx directory instead.
+
+Next, build Tcl using the make command. If the system you are building on has multiple cores, running make in parallel will speed up the build. Just use the -j option, and pass it a degree of parallelism (just use the number of cores your system has available), e.g.:
 
 Step 4: Define module function to use lmod (optional for use with EasyBuild):
 
