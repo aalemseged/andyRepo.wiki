@@ -97,5 +97,5 @@ Step 4: Define module function to use lmod (optional for use with EasyBuild):
 
 > export LMOD_CMD=$HOME/lmod/6.1/libexec/lmod
 
-**Next:** [Install EasyBuild](https://github.com/aalemseged/andyRepo/wiki/Installing-EasyBuild)
+**Next Step (Finally):** [Install EasyBuild](https://github.com/aalemseged/andyRepo/wiki/Installing-EasyBuild)
 
