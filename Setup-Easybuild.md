@@ -71,4 +71,4 @@ $ echo $LMOD_CMD
 
 ### EasyBuild requirements OK!
 
-**Next:** [Install Python](https://github.com/aalemseged/andyRepo/wiki/Install-Python-2.x.x) 
+**Next Step:** [Install Python](https://github.com/aalemseged/andyRepo/wiki/Install-Python-2.x.x) 
