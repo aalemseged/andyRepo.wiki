@@ -66,6 +66,4 @@ To make a long story short, this is the commands we need to execute:
 
 > export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
 
-**Tip**
-
-Add these line in .bashrc file, that way they’ll be executed every time we log in. 
+**Tip**: Add these line in .bashrc file, that way they’ll be executed every time we log in. 
