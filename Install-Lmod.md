@@ -78,7 +78,7 @@ Step 2: Configure, build and install Lmod build, in a custom prefix:
 
 > ./configure --prefix=$HOME && make install
 
-Note: During this step if you encountered an error please refer to Troubleshoot Lmod page of this wiki
+**Note:** During this step if you encountered an error please refer to [Troubleshood Lmod Error](https://github.com/aalemseged/andyRepo/wiki/Troubleshoot-Lmod) page of this wiki
 
 Step 3: Update $PATH so lmod is available (put this in your .bashrc):
 
