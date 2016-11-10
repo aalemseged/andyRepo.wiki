@@ -36,11 +36,14 @@ Take a look at our HUST‘14 workshop paper Modern Scientific Software Managemen
 STEP 0: check EasyBuild requirements -- http://easybuild.readthedocs.io/en/latest/Installation.html
 requirements 
 - Python version 2.x -- https://www.python.org/ 
-  (EasyBuild does not support Python3yet)  
+  (EasyBuild does not support Python3yet) 
+    * To see how to install python [click here](https://github.com/aalemseged/andyRepo/wiki/Install-Python-2.x.x) 
 - setuptools (recommended) -- https://pypi.python.org/pypi/setuptools
   (the bootstrap script will try to install an old setuptools version if it is missing)
+    * To see how to install setuptools [click here](https://github.com/aalemseged/andyRepo/wiki/Install-Setuptools)
 - an environment modules tool, providing the 'module' command; 
-  Lmod is recommended, see https://github.com/TACC/Lmod  
+  Lmod is recommended, see https://github.com/TACC/Lmod 
+    * To see how to install environment modules tool [click here](https://github.com/aalemseged/andyRepo/wiki/Install-Lmod) 
 - either $LMOD_CMD must be defined, or the module command binary ('lmod') must be available via $PATH
 
 ### Final Output
