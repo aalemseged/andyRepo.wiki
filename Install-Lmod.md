@@ -20,13 +20,40 @@ Optionally, check whether the lua binary indeed doesn’t link to any unexpected
 
 >$ ldd $HOME/lua/bin/lua
         
-       > linux-vdso.so.1 (0x00007fffad7ff000)
+> linux-vdso.so.1 (0x00007fffad7ff000)
         
-       > libm.so.6 => /lib64/libm.so.6 (0x00007ff9914db000)
+> libm.so.6 => /lib64/libm.so.6 (0x00007ff9914db000)
        
-       > libdl.so.2 => /lib64/libdl.so.2 (0x00007ff9912d7000)
+> libdl.so.2 => /lib64/libdl.so.2 (0x00007ff9912d7000)
         
-       > libc.so.6 => /lib64/libc.so.6 (0x00007ff990f2a000)
+> libc.so.6 => /lib64/libc.so.6 (0x00007ff990f2a000)
         
-       > /lib64/ld-linux-x86-64.so.2 (0x00007ff9917d9000)
+> /lib64/ld-linux-x86-64.so.2 (0x00007ff9917d9000)
 
+### Tcl
+
+Go to http://www.tcl.tk and download the latest Tcl sources. At the time of writing, the latest available Tcl version was 8.5.15, which can be downloaded from here. The remainder of these commands will assume Tcl v8.5.15 is being installed, you may need to adjust them accordingly. Note: Stick to Tcl v8.5.x, don’t consider using the more recent v8.6.x or higher, since the environment modules package is not compatible with those Tcl versions.
+
+    Unpack the Tcl source tarball:
+
+   > tar xfvz tcl8.5.15-src.tar.gz
+
+Pick a location where you will install Tcl. It should be a directory you have write permissions on. My suggestion would be to use something like $HOME/.local/Tcl.
+
+    Go to the unix subdirectory of the unpacked Tcl directory, and run the configure script using the --prefix option:
+
+   > cd tcl8.5.15/unix
+   
+   > ./configure --prefix=$HOME/.local/Tcl
+
+    If you’re building Tcl and environment modules on Mac, you should run configure in the tcl8.5.15/macosx directory instead.
+
+    Next, build Tcl using the make command. If the system you are building on has multiple cores, running make in parallel will speed up the build. Just use the -j option, and pass it a degree of parallelism (just use the number of cores your system has available), e.g.:
+
+   > make -j 4
+
+    The final step consists of installing Tcl to the directory specified in step 4. To do this, simply run:
+
+   > make install
+
+All done! Now you are ready to build the environment modules package, which requires Tcl.
