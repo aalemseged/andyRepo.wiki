@@ -1,19 +1,19 @@
-Installation Instructions
+## Installation Instructions
 
 The recommended way to bootstrap setuptools on any system is to download ez_setup.py and run it using the target Python environment. Different operating systems have different recommended techniques to accomplish this basic routine, so below are some examples to get you started.
 
-Setuptools requires Python 2.6 or later. 
-To install setuptools on Python 2.4 or Python 2.5, use the bootstrap script for setuptools 1.x.x.
-To install setuptools 28.8.0 on unix.
-  Download ez_setup.py and run it using the target Python version. The script will download the appropriate version and install it for you:
+* Setuptools requires Python 2.6 or later. 
+* To install setuptools on Python 2.4 or Python 2.5, use the bootstrap script for setuptools 1.x.x.
+* To install setuptools 28.8.0 on unix.
+  * Download ez_setup.py and run it using the target Python version. The script will download the appropriate version and install it for you:
 
 > wget https://bootstrap.pypa.io/ez_setup.py -O - | python
 
-Note that you will may need to invoke the command with superuser privileges to install to the system Python:
+* Note that you will may need to invoke the command with superuser privileges to install to the system Python:
 
 > wget https://bootstrap.pypa.io/ez_setup.py -O - | sudo python
 
-Alternatively, Setuptools may be installed to a user-local path:
+* Alternatively, Setuptools may be installed to a user-local path:
 
 > wget https://bootstrap.pypa.io/ez_setup.py -O - | python - --user
 
