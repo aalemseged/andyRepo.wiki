@@ -33,3 +33,5 @@ Check the latest version installed of python using below command
  > $ python2.7 -V
  
  > Python 2.7.12
+
+**Next:** [Install Setuptools](https://github.com/aalemseged/andyRepo/wiki/Install-Setuptools)
