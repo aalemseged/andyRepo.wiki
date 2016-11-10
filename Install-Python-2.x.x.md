@@ -9,7 +9,7 @@ Step 2: Download Python 2.7
 Download Python using following command from python official site. You can also download latest version in place of specified below.
 
  > cd /usr/src
-   wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
+wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
 
 Step 3: Extract Archive and Compile
 
