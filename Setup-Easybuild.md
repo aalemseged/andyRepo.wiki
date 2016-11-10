@@ -67,3 +67,5 @@ $ echo $LMOD_CMD
 * /Users/kehoste/.lmod/lmod/6.4.1/libexec/lmod
 
 ### EasyBuild requirements OK!
+
+**Next:** [Install Python](https://github.com/aalemseged/andyRepo/wiki/Install-Python-2.x.x) 
