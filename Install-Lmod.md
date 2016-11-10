@@ -86,12 +86,8 @@ Optionally, give it a spin:
 
 > $ lmod --version
 
-Enable the official Puppet Labs collection repository with these commands:
-
-    cd ~ && wget https://apt.puppetlabs.com/puppetlabs-release-pc1-trusty.deb
-    sudo dpkg -i puppetlabs-release-pc1-trusty.deb
-
-Then install the puppet-agent package:
+    Modules based on Lua: Version 6.1  2016-02-05 16:31
+    by Robert McLay mclay@tacc.utexas.edu
 
 Step 4: Define module function to use lmod (optional for use with EasyBuild):
 
