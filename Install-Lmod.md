@@ -86,7 +86,12 @@ Optionally, give it a spin:
 
 > $ lmod --version
 
-sudo timedatectl set-timezone America/New_York
+Enable the official Puppet Labs collection repository with these commands:
+
+cd ~ && wget https://apt.puppetlabs.com/puppetlabs-release-pc1-trusty.deb
+sudo dpkg -i puppetlabs-release-pc1-trusty.deb
+
+Then install the puppet-agent package:
 
 Step 4: Define module function to use lmod (optional for use with EasyBuild):
 
