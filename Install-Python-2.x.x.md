@@ -29,6 +29,6 @@ Step 4: Check the Python Version
 
 Check the latest version installed of python using below command
 
- > python2.7 -V
+ > $ python2.7 -V
  
  > Python 2.7.12
