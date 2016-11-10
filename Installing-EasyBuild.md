@@ -9,3 +9,8 @@ Install EasyBuild using the bootstrap script (highly recommended):
 > $ module use /tmp/$USER/modules/all
 
 > $ module load EasyBuild
+
+Update EasyBuild with . . . EasyBuild!
+> $ eb EasyBuild-2.9.0.eb
+or (requires EasyBuild 2.9.0):
+> $ eb --install-latest-eb-release
