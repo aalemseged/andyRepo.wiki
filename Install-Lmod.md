@@ -52,8 +52,20 @@ Next, build Tcl using the make command. If the system you are building on has mu
 
    > make -j 4
 
-    The final step consists of installing Tcl to the directory specified in step 4. To do this, simply run:
+The final step consists of installing Tcl to the directory specified in step 4. To do this, simply run:
 
    > make install
 
 All done! Now you are ready to build the environment modules package, which requires Tcl.
+
+### Set up your environment
+
+Because we’ve installed Tcl in a non-default location, we need to make sure your environment is setup up correctly to use them.
+
+To make a long story short, this is the commands we need to execute:
+
+> export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
+
+**Tip**
+
+Add these line in .bashrc file, that way they’ll be executed every time we log in. 
