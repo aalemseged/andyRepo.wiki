@@ -16,4 +16,4 @@
 
 > ./configure --prefix=$HOME && make install
 
-**Note:** If this is fine you can continue the rest of the installations.
+**Note:** If this is fine you can continue to the rest of the installations ([click here](https://github.com/aalemseged/andyRepo/wiki/Install-Lmod)).
