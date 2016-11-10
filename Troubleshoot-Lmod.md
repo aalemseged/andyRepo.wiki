@@ -14,6 +14,6 @@
 
 > cd ~/Lmod-6.1
 
-> ./configure --prefix=$HOME
+> ./configure --prefix=$HOME && make install
 
 **Note:** If this is fine you can continue the rest of the installations.
