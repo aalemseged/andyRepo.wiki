@@ -25,6 +25,7 @@ Use below set of commands to extract Python source code and compile it on your s
  > make altinstall
 
 make altinstall is used to prevent replacing the default python binary file /usr/bin/python.
+
 Step 4: Check the Python Version
 
 Check the latest version installed of python using below command
