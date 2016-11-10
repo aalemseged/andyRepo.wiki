@@ -66,4 +66,4 @@ $ echo $LMOD_CMD
 
 * /Users/kehoste/.lmod/lmod/6.4.1/libexec/lmod
 
-****EasyBuild requirements OK!
+### EasyBuild requirements OK!
