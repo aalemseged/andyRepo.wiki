@@ -88,8 +88,8 @@ Optionally, give it a spin:
 
 Enable the official Puppet Labs collection repository with these commands:
 
-cd ~ && wget https://apt.puppetlabs.com/puppetlabs-release-pc1-trusty.deb
-sudo dpkg -i puppetlabs-release-pc1-trusty.deb
+    cd ~ && wget https://apt.puppetlabs.com/puppetlabs-release-pc1-trusty.deb
+    sudo dpkg -i puppetlabs-release-pc1-trusty.deb
 
 Then install the puppet-agent package:
 
