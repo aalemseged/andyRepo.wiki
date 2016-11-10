@@ -87,7 +87,7 @@ Optionally, give it a spin:
 > $ lmod --version
 
     Modules based on Lua: Version 6.1  2016-02-05 16:31
-    by Robert McLay mclay@tacc.utexas.edu
+        by Robert McLay mclay@tacc.utexas.edu
 
 Step 4: Define module function to use lmod (optional for use with EasyBuild):
 
