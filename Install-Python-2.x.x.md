@@ -2,7 +2,7 @@ Step 1: Install GCC
 
 Firstly make sure that you have gcc package installed on your system. Use following command to install gcc if you don’t have it installed.
 
- > yum install gcc
+ > sudo yum install gcc
 
 Step 2: Download Python 2.7
 
@@ -10,7 +10,7 @@ Download Python using following command from python official site. You can also 
 
  > cd /usr/src 
 
- > wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
+ > sudo wget https://www.python.org/ftp/python/2.7.12/Python-2.7.12.tgz
 
 Step 3: Extract Archive and Compile
 
