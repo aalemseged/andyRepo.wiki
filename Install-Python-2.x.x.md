@@ -16,7 +16,7 @@ Step 3: Extract Archive and Compile
 
 Use below set of commands to extract Python source code and compile it on your system using altinstall.
 
- > tar xzf Python-2.7.12.tgz
+ > sudo tar xzf Python-2.7.12.tgz
    
  > cd Python-2.7.12
    
