@@ -113,7 +113,8 @@ Steps to resize the hard disk
 
     Resize the file-system to use up the space made available in the Logical Volume
 
-    # resize2fs /dev/mapper/VolGroupOS-lv_root Note: Apparently CentOS 7 uses XFS as the default file system and as a result resize2fs will fail. So we need to issue the following command instead of resize2fs.
+    # resize2fs /dev/mapper/VolGroupOS-lv_root 
+    Note: Apparently CentOS 7 uses XFS as the default file system and as a result resize2fs will fail. So we need  to issue the following command instead of resize2fs.
  
     # xfs_growfs /dev/
 
