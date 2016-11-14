@@ -103,7 +103,8 @@ Steps to resize the hard disk
 
     # vgextend VolGroupOS /dev/sda3
 
-    Extend the logical volume to use more of the Volume Group size now available to it. You can either tell it to add a set amount of space in Megabytes, Gigabytes or Terabytes, and control the growth of the Disk:
+    Extend the logical volume to use more of the Volume Group size now available to it. You can either tell 
+    it to add a set amount of space in Megabytes, Gigabytes or Terabytes, and control the growth of the Disk:
 
     # lvextend -L+20G /dev/mapper/VolGroupOS-lv_root
 
@@ -115,7 +116,8 @@ Steps to resize the hard disk
 
     # resize2fs /dev/mapper/VolGroupOS-lv_root 
     
-    Note: Apparently CentOS 7 uses XFS as the default file system and as a result resize2fs will fail. So we need  to issue the following command instead of resize2fs.
+    Note: Apparently CentOS 7 uses XFS as the default file system and as a result resize2fs will fail. 
+    So we need  to issue the following command instead of resize2fs.
  
     # xfs_growfs /dev/
 
