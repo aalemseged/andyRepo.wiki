@@ -17,31 +17,41 @@ Steps to resize the hard disk
     # cd provisioning/boxes/mybox
     # vagrant halt
 
-    Locate the VirtuaBox VM and the HDD attached to its SATA Controller. In this instance we're assuming the VM is located in the default location and is named mybox_default_1382400620.
+    Locate the VirtuaBox VM and the HDD attached to its SATA Controller. In this instance we're assuming the 
+    VM is located in the default location and is named mybox_default_1382400620.
 
     # cd ~/VirtualBox\ VMs/mybox_default_1382400620
     # VBoxManage showvminfo mybox_default_1382400620 | grep ".vmdk"
 
-    The showvminfo command should show you the location on the file-system of the HDD of type VMDK along with the name of the Controller it is attached to - it will look something like this:
+    The showvminfo command should show you the location on the file-system of the HDD of type VMDK 
+    along with the name of the Controller it is attached to - it will look something like this:
 
-    SATA Controller (0, 0): C:\Users\user.name\VirtualBox VMs\mybox_default_1382400620\box-disk1.vmdk (UUID: 2f79610e-6c06-46d5-becb-448386ea40ec)
+    SATA Controller (0, 0): C:\Users\user.name\VirtualBox VMs\mybox_default_1382400620\box-disk1.vmdk 
+    (UUID: 2f79610e-6c06-46d5-becb-448386ea40ec)
 
     clone the VMDK type disk to a VDI type disk so it can be resized.
 
     # cd ~/VirtualBox\ VMs/mybox_default_1382400620
     # VBoxManage clonehd "box-disk1.vmdk" "clone-disk1.vdi" --format vdi
 
-    NOTE: We do this because VMDK type disks cannot be resized by VirtualBox. It has the added benefit of allowing us to keep our original disk backed-up during the resize operation.
+    NOTE: We do this because VMDK type disks cannot be resized by VirtualBox. It has the added benefit of 
+    allowing us to keep our original disk backed-up during the resize operation.
 
-    Find out how big the disk is currently, to determine how large to make it when resized. The information will show the current size and the Format variant. If Dynamic Allocation was used to create the disk, the Format variant will be "dynamic default".
+    Find out how big the disk is currently, to determine how large to make it when resized. The information 
+    will show the current size and the Format variant. If Dynamic Allocation was used to create the disk, 
+    the Format variant will be "dynamic default".
 
     # VBoxManage showhdinfo "clone-disk1.vdi"
 
-    Resize the cloned disk to give it more space. The size argument below is given in Megabytes (1024 Bytes = 1 Megabyte). Because this disk was created using dynamic allocation I'm going to resize it to 100 Gigabytes.
+    Resize the cloned disk to give it more space. The size argument below is given in Megabytes 
+    (1024 Bytes = 1 Megabyte). Because this disk was created using dynamic allocation I'm going to 
+    resize it to 100 Gigabytes.
 
     # VBoxManage modifyhd "clone-disk1.vdi" --resize 102400
 
-    NOTE: If the disk was created using dynamic allocation (see previous step) then the physical size of the disk will not need to match its logical size - meaning you can create a very large logical disk that will increase in physical size only as space is used.
+    NOTE: If the disk was created using dynamic allocation (see previous step) then the physical size of the disk
+    will not need to match its logical size - meaning you can create a very large logical disk that will increase 
+    in physical size only as space is used.
 
     TIP: To convert a Gigabyte value into Megabytes use an online calculator.
 
@@ -49,9 +59,11 @@ Steps to resize the hard disk
 
     # VBoxManage showvminfo mybox_default_1382400620 | grep "Storage"
 
-    Attach the newly resized disk to the Storage Controller of the Virtual Machine. In our case we're going to use the same name for the Storage Controller, SATA Controller, as revealed in the step above.
+    Attach the newly resized disk to the Storage Controller of the Virtual Machine. In our case we're going to 
+    use the same name for the Storage Controller, SATA Controller, as revealed in the step above.
 
-    # VBoxManage storageattach mybox_default_1382400620 --storagectl "SATA Controller" --port 0 --device 0 --type hdd --medium clone-disk1.vdi
+    # VBoxManage storageattach mybox_default_1382400620 --storagectl "SATA Controller" --port 0 --device 0 
+    --type hdd --medium clone-disk1.vdi
 
     Reboot the Virtual Machine using Vagrant.
 
