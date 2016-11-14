@@ -4,12 +4,11 @@ Our Virtual Machines are provisioned using Vagrant from a Linux base box to run 
 Some assumptions
 
 The following steps assume you've got a set-up like mine, where:
-
-    you use a Cygwin or Linux command-line terminal on your host machine
-    the VirtualBox install path is in your Windows (and therefore Cygwin bash) PATH environment variable
-    the vagrant boxes live at the path provisioning/boxes/mybox
-    your Cygwin HOME path is the same as your Windows %USERPROFILE% (see How do I change my Cygwin HOME folder after installation)
-    VirtualBox creates new Virtual Machines in the default location ~/VirtualBox\ VMs/
+you use a Cygwin or Linux command-line terminal on your host machine
+the VirtualBox install path is in your Windows (and therefore Cygwin bash) PATH environment variable
+the vagrant boxes live at the path provisioning/boxes/mybox
+your Cygwin HOME path is the same as your Windows %USERPROFILE% (see How do I change my Cygwin HOME folder after installation)
+VirtualBox creates new Virtual Machines in the default location ~/VirtualBox\ VMs/
 
 Steps to resize the hard disk
 
