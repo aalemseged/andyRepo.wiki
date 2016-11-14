@@ -125,7 +125,9 @@ Steps to resize the hard disk
 
     # df -h 
 
-    A restart of the VM using vagrant may be a good idea here, to ensure that all services are running correctly now that there is more space available. Exit the root user, exit the vagrant user and ssh session, then tell vagrant to restart the machine.
+    A restart of the VM using vagrant may be a good idea here, to ensure that all services are running correctly 
+    now that there is more space available. Exit the root user, exit the vagrant user and ssh session, 
+    then tell vagrant to restart the machine.
 
     # exit
     # exit
