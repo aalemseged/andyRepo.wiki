@@ -10,3 +10,50 @@ control repository.
      * A Puppetfile
      * The manifests/ directory and everything in it
      * The hieradata/ directory (optional)
+
+* If you want to import from your existing setup, the process could look something like
+this:
+
+[vagrant@client ~]$ cd /etc/puppetlabs/code/environments/production
+
+[vagrant@client production]$ **git init**
+
+[vagrant@client production]$ **git checkout -b production**
+
+Switched to a new branch 'production'
+
+[vagrant@client production]$ **git add environment.conf**
+
+[vagrant@client production]$ **git add Puppetfile**
+
+[vagrant@client production]$ **git add manifests**
+
+[vagrant@client production]$ **git commit -m "production environment"**
+
+[production (root-commit) 7204191] production environment
+
+3 files changed, 71 insertions(+)
+
+create mode 100644 environment.conf
+
+[vagrant@client production]$ **git remote add origin \**
+
+**https://github.com/example/control-repo.git**
+
+[vagrant@client production]$ **git push --set-upstream origin production**
+
+Counting objects: 3, done.
+
+Compressing objects: 100% (2/2), done.
+
+Writing objects: 100% (3/3), 657 bytes | 0 bytes/s, done.
+
+Total 3 (delta 0), reused 0 (delta 0)
+
+To https://github.com/jorhett/control-repo-test.git
+
+* [new branch]
+
+production -> production
+
+Branch production set up to track remote branch production from origin.
