@@ -29,9 +29,9 @@ Always use -v or --verbose when performing a purge.
 * To prevent r10k from wiping out a module you are building, you can add an entry to
 the Puppetfile that tells r10k to ignore it:
 
- still hacking on this
+  __still hacking on this__
  
-** mod** 'my-test', :local => true
+  _**mod** 'my-test', :local => true_
 
 
 
