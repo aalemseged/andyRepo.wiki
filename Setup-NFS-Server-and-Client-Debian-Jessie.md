@@ -18,13 +18,13 @@ Two Debian Jessie systems are used:
 
 Install NFS server packages on the server
 
-> apt-get install nfs-kernel-server nfs-common
+    apt-get install nfs-kernel-server nfs-common
 
 **Client:**
 
 On the client we can install NFS as follows (this is actually the same as on the server):
 
-> apt-get install nfs-common
+    apt-get install nfs-common
 
 ### 3. Exporting Directories on the Server
 
