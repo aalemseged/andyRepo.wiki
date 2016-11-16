@@ -58,15 +58,41 @@ The final step consists of installing Tcl to the directory specified in step 4. 
 
 All done! Now you are ready to build the environment modules package, which requires Tcl.
 
+### Environment Modules
+
+Download the latest source tarball for the environment modules tools from http://modules.sourceforge.net/. At the time of writing, the latest available version is 3.2.10 which can be downloaded from here.
+
+    Unpack the downloaded source tarball:
+
+    tar xfvz modules-3.2.10.tar.gz
+
+Configure the build, again use --prefix to specify where to install the environment modules tool in the end. If you needed to install Tcl by hand as outlined in the previous section, you’ll also need to specify where it was installed using the --with-tcl option:
+
+    cd modules-3.2.10
+    ./configure --prefix=$HOME/.local/environment-modules --with-tcl=$HOME/.local/Tcl/lib
+
+    Build with make, consider parallel build if your system is recent enough:
+
+    make -j 4
+
+    Install:
+
+    make install
+
+Alright, now just one more thing...
+
 ### Set up your environment
 
 Because we’ve installed Tcl in a non-default location, we need to make sure your environment is setup up correctly to use them.
 
 To make a long story short, this is the commands we need to execute:
 
-> export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
+export PATH=$HOME/.local/environment-modules/Modules/3.2.10/bin:$PATH
+export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
+# adjust line below if you're using a shell other than bash, check with 'echo $SHELL'
+source $HOME/.local/environment-modules/Modules/3.2.10/init/bash
 
-**Tip**: Add these line in .bashrc file, that way they’ll be executed every time we log in. 
+**Tip:** Add these three lines in your .bashrc file, that way they’ll be executed every time you log in. 
 
 ### Lmod
 
