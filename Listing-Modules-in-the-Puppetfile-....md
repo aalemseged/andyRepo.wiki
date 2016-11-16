@@ -34,5 +34,5 @@ the Puppetfile that tells r10k to ignore it:
   _**mod** 'my-test', :local => true_
 
 
-
+**Next** [Creating a control repository](https://github.com/aalemseged/andyRepo/wiki/Creating-a-Control-Repository-%28in-r10k%29)
 
