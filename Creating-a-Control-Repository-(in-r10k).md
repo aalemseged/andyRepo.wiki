@@ -13,6 +13,8 @@ control repository.
 
 * If you want to import from your existing setup, the process could look something like
 this:
+**Note:** Don’t forget to change the branch name as the first step. This
+will avoid creating a master branch that you need to remove.
 
 _[vagrant@client ~]$_ **cd /etc/puppetlabs/code/environments/production**
 
