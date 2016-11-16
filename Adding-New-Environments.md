@@ -22,3 +22,16 @@ move the files to the newly created repository:
  _[vagrant@client_ test]$ **git checkout -b test**
 
  _[vagrant@client_ test]$ **mv ../test.backup/* ./**
+
+* Make any changes that are specific to the test environment, then commit the reposi‐
+tory back to the control repo with the following commands:
+
+ _[vagrant@client production]$_ **git add changed files**
+
+ _[vagrant@client production]$_ **git commit -m "adding test environment"**
+
+ _[vagrant@client production]$_ **git push --set-upstream origin test**
+
+* Follow this process any time you wish to create a new environment. No changes to
+the r10k configuration are necessary, as each branch is automatically checked out into
+an environment path of the same name.
