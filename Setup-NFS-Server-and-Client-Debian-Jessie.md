@@ -57,3 +57,9 @@ To apply the changes in /etc/exports, we restart the kernel nfs server
 
 ### 4. Mounting the NFS shares on the Client
 
+**Client:**
+
+First we create the directories where we want to mount the NFS shares, e.g.:
+
+mkdir -p /mnt/nfs/home/client1
+mkdir -p /var/www
