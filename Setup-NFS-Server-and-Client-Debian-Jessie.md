@@ -189,5 +189,5 @@ and
 ### 7. References
 
 
-    Linux NFS: [http://nfs.sourceforge.net/](http://nfs.sourceforge.net/)
+    Linux NFS: [Linux NFS](http://nfs.sourceforge.net/)
     Debian: [http://www.debian.org/](http://www.debian.org/)
