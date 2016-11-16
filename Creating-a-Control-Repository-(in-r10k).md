@@ -63,3 +63,5 @@ Branch production set up to track remote branch production from origin.
 **Note:** Don’t forget to change the branch name as the first step. This
 will avoid creating a master branch that you need to remove.
 
+* If you want to start from an existing example, [clone the puppet labs control repository template](https://github.com/puppetlabs/control-repo).
+
