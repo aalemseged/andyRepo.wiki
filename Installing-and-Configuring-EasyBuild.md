@@ -21,13 +21,20 @@ or (requires EasyBuild 2.9.0):
 ## Configuring EasyBuild
 
 By default, EasyBuild will (ab)use $HOME/.local/easybuild .
+
 You should configure EasyBuild to your preferences, via:
-• configuration file(s): key-value lines, text files (e.g., prefix=/tmp )
-• environment variables (e.g., $EASYBUILD PREFIX set to /tmp )
-• command line parameters (e.g., --prefix=/tmp )
+
+* configuration file(s): key-value lines, text files (e.g., prefix=/tmp )
+* environment variables (e.g., $EASYBUILD PREFIX set to /tmp )
+* command line parameters (e.g., --prefix=/tmp )
+
 Consistency across these options is guaranteed (see eb --help | tail ).
+
 Priority among different options: cmdline, env vars, config file.
+
 For example:
-• --prefix overrules $EASYBUILD PREFIX
-• $EASYBUILD PREFIX overrules prefix in configuration file
+
+* --prefix overrules $EASYBUILD PREFIX
+* $EASYBUILD PREFIX overrules prefix in configuration file
+
 Use eb --show-config to get an overview of the current configuration.
