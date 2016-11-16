@@ -1,7 +1,7 @@
 * Within each environment directory, create a file named Puppetfile. Following is an
 example that should be pretty easy to understand:
   
-   # Puppet forge
+     Puppet forge
   
    **forge** "http://forge.puppetlabs.com"
   
