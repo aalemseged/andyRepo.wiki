@@ -19,6 +19,7 @@ can install one from the learning repository we’ve been using with this comman
 example:
 
 **basedir:** '/etc/puppetlabs/code/environments'
+
 **remote: 'git@github.com:jorhett/learning-mcollective'**
  
  **prefix:** false
