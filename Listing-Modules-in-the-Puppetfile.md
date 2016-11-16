@@ -49,4 +49,4 @@ example that should be pretty easy to understand:
   
   :commit => '346832a5f88a0ec43d' # or specific commit
 
-Continue [Listing Modules in the Puppetfile](https://github.com/aalemseged/andyRepo/wiki/Listing-Modules-in-the-Puppetfile-...)
+**Continue** [Listing Modules in the Puppetfile](https://github.com/aalemseged/andyRepo/wiki/Listing-Modules-in-the-Puppetfile-...)
