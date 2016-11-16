@@ -21,7 +21,7 @@ useful after a major update has been merged, where some modules are no longer ne
 
  _INFO -> Removing unmanaged path_
 
-_ /etc/puppetlabs/code/environments/test/modules/now-obsolete_
+ /etc/puppetlabs/code/environments/test/modules/now-obsolete
 
 **Note:** The purge command will silently wipe out any module that you forgot to add to the Puppetfile. 
 Always use -v or --verbose when performing a purge.
