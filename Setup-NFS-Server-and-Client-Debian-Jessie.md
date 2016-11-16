@@ -44,7 +44,7 @@ The /var/www directory exists most likely on your server. If not, then create it
 
 Now we must modify /etc/exports where we "export" our NFS shares. We specify /home/pclient and /var/www as NFS shares and tell NFS to make accesses to /home/pclient as user nobody (to learn more about /etc/exports, its format and available options, take a look at
 
-    vim /etc/exports
+    > vim /etc/exports
 
     /home/pclient           192.168.0.101(rw,sync,no_subtree_check)
     /var/www                192.168.0.101(rw,sync,fsid=0,crossmnt,no_subtree_check,no_root_squash)
