@@ -10,6 +10,8 @@ Install EasyBuild using the bootstrap script (highly recommended):
 
 > $ module load EasyBuild
 
+**Tip:** Include the last two commands in .bashrc file, so we don't need to use and load the modules every time we open a new shell or reboot our machine.
+
 Update EasyBuild with . . . EasyBuild!
 
 > $ eb EasyBuild-2.9.0.eb
