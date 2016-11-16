@@ -19,6 +19,13 @@ useful after a major update has been merged, where some modules are no longer ne
 
  _[vagrant@client test]$_ **r10k puppetfile purge -v**
 
- INFO -> Removing unmanaged path
+ _INFO -> Removing unmanaged path_
 
- /etc/puppetlabs/code/environments/test/modules/now-obsolete
+_ /etc/puppetlabs/code/environments/test/modules/now-obsolete_
+
+**Note:** The purge command will silently wipe out any module that you forgot to add to the Puppetfile. 
+Always use -v or --verbose when performing a purge.
+
+
+
+
