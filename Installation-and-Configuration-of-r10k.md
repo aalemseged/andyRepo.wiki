@@ -6,10 +6,11 @@ ules in multiple states of development. Tracking dependencies would be a nightma
 without a tool to manage this. r10k provides a way to track and manage dependencies
 that snaps right into a branch-oriented workflow.
   
-   * Puppet Enterprise includes r10k in the [Code Manager](https://docs.puppet.com/pe/latest/code_mgr.html) installa‐
-tion, which makes the following step unnecessary.
+   * Puppet Enterprise includes r10k in the [Code Manager](https://docs.puppet.com/pe/latest/code_mgr.html) 
+installation, which makes the following step unnecessary.
 * Create a cache directory for r10k and make it writable by the vagrant user before
 installing the r10k gem:
+
 _sudo mkdir /var/cache/r10k_
 _sudo chown vagrant /var/cache/r10k_
 _$ sudo gem install r10k_
