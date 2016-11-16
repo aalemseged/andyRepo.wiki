@@ -59,3 +59,7 @@ To https://github.com/jorhett/control-repo-test.git
 production -> production
 
 Branch production set up to track remote branch production from origin.
+
+**Note:** Don’t forget to change the branch name as the first step. This
+will avoid creating a master branch that you need to remove.
+
