@@ -11,9 +11,9 @@ modules/ subdirectory:
    _[vagrant@client test]$_ **r10k puppetfile check**
 
    _Syntax OK_
+
 * r10k can remove any module not specified in the Puppetfile. This can be especially
-useful after a major update has been merged, where some modules are no longer nec‐
-essary:
+useful after a major update has been merged, where some modules are no longer necessary:
  
  _[vagrant@client ~]$_ cd **/etc/puppetlabs/code/environments/test**
 
