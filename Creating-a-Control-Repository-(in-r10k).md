@@ -65,5 +65,5 @@ will avoid creating a master branch that you need to remove.
 
 * If you want to start from an existing example, [clone the puppet labs control repository template](https://github.com/puppetlabs/control-repo).
 
-**Next:** [Configuring a Resources(in r10k)](https://github.com/aalemseged/andyRepo/wiki/Configuring-r10k-Sources)
+**Next:** [Configuring r10k Sources](https://github.com/aalemseged/andyRepo/wiki/Configuring-r10k-Sources)
 
