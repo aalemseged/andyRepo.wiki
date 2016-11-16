@@ -18,6 +18,10 @@ or (requires EasyBuild 2.9.0):
 
 > $ eb --install-latest-eb-release
 
+Reference:
+
+http://easybuild.readthedocs.org/en/latest/Installation.html
+
 ## Configuring EasyBuild
 
 By default, EasyBuild will (ab)use $HOME/.local/easybuild .
@@ -38,3 +42,23 @@ For example:
 * $EASYBUILD PREFIX overrules prefix in configuration file
 
 Use eb --show-config to get an overview of the current configuration.
+
+### Reference:
+
+http://easybuild.readthedocs.org/en/latest/Configuration.html
+
+## Basic usage
+
+* specify software name/version and toolchain to ‘eb’ command
+* commonly via name(s) of easyconfig file(s):
+    eb GCC-4.9.2.eb Clang-3.6.0-GCC-4.9.2.eb
+* or directory name(s) providing set(s) of easyconfig files:
+    eb $HOME/myeasyconfigs
+* or via command line options:
+    eb --software-name=GCC
+* --robot/-r: dependency resolution, --debug/-d: debug logging
+    eb WRF-3.6.1-foss-2015a-dmpar.eb -dr
+
+### Reference:
+
+http://easybuild.readthedocs.org/en/latest/Using_the_EasyBuild_command_line.html
