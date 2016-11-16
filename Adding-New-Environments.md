@@ -35,3 +35,5 @@ tory back to the control repo with the following commands:
 * Follow this process any time you wish to create a new environment. No changes to
 the r10k configuration are necessary, as each branch is automatically checked out into
 an environment path of the same name.
+
+Next [Populating A New Installation](https://github.com/aalemseged/andyRepo/wiki/Populating-a-New-Installation)
