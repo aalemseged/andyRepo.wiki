@@ -88,10 +88,10 @@ Because we’ve installed Tcl in a non-default location, we need to make sure yo
 
 To make a long story short, this is the commands we need to execute:
 
-export PATH=$HOME/.local/environment-modules/Modules/3.2.10/bin:$PATH
-export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
-# adjust line below if you're using a shell other than bash, check with 'echo $SHELL'
-source $HOME/.local/environment-modules/Modules/3.2.10/init/bash
+    export PATH=$HOME/.local/environment-modules/Modules/3.2.10/bin:$PATH
+    export LD_LIBRARY_PATH=$HOME/.local/Tcl/lib:$LD_LIBRARY_PATH
+adjust line below if you're using a shell other than bash, check with 'echo $SHELL'
+    source $HOME/.local/environment-modules/Modules/3.2.10/init/bash
 
 **Tip:** Add these three lines in your .bashrc file, that way they’ll be executed every time you log in. 
 
