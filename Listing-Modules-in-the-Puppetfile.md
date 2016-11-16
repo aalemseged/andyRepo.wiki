@@ -1,7 +1,7 @@
 * Within each environment directory, create a file named Puppetfile. Following is an
 example that should be pretty easy to understand:
   
-      ``Puppet forge
+      Puppet forge
   
      **forge** "http://forge.puppetlabs.com"
   
@@ -47,4 +47,4 @@ example that should be pretty easy to understand:
   
    or specific tag
   
-  :commit => '346832a5f88a0ec43d' # or specific commit``
+  :commit => '346832a5f88a0ec43d' # or specific commit
