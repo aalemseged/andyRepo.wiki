@@ -26,6 +26,13 @@ useful after a major update has been merged, where some modules are no longer ne
 **Note:** The purge command will silently wipe out any module that you forgot to add to the Puppetfile. 
 Always use -v or --verbose when performing a purge.
 
+* To prevent r10k from wiping out a module you are building, you can add an entry to
+the Puppetfile that tells r10k to ignore it:
+
+ still hacking on this
+ 
+** mod** 'my-test', :local => true
+
 
 
 
