@@ -37,14 +37,14 @@ example that should be pretty easy to understand:
   
   an alternate branch
   
-  # Define which version to install using one of the following
+   Define which version to install using one of the following
   
   :ref => '0.2.0'
   
-  # a specific version
+   a specific version
 
-  #:tag => '0.1.1'
+  :tag => '0.1.1'
   
-  # or specific tag
+   or specific tag
   
-  #:commit => '346832a5f88a0ec43d' # or specific commit
+  :commit => '346832a5f88a0ec43d' # or specific commit
