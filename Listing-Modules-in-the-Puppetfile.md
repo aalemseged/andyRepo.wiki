@@ -1,25 +1,25 @@
 * Within each environment directory, create a file named Puppetfile. Following is an
 example that should be pretty easy to understand:
   
-     Puppet forge
+      Puppet forge
   
-   **forge** "http://forge.puppetlabs.com"
+     **forge** "http://forge.puppetlabs.com"
   
-   **moduledir** = 'modules'
+     **moduledir** = 'modules'
   
-    relative path to environment (default)
+      relative path to environment (default)
   
-    Puppet Forge modules
+      Puppet Forge modules
   
-  **mod** "puppetlabs/inifile", "1.4.1"
+    **mod** "puppetlabs/inifile", "1.4.1"
   
-   get a specific version
+     get a specific version
   
-  **mod** "puppetlabs/stdlib"
+    **mod** "puppetlabs/stdlib"
   
-   get latest, don't update thereafter
+    get latest, don't update thereafter
   
-  **mod** "jorhett/mcollective", :latest # update to latest version every time
+    **mod** "jorhett/mcollective", :latest # update to latest version every time
   
    track master from GitHub
   
