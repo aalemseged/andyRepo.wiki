@@ -46,8 +46,8 @@ Now we must modify /etc/exports where we "export" our NFS shares. We specify /ho
 
 > vim /etc/exports
 
-    /home/pclient           192.168.0.101(rw,sync,no_subtree_check)
-    /var/www                192.168.0.101(rw,sync,fsid=0,crossmnt,no_subtree_check,no_root_squash)
+    /home/pclient           192.168.33.30(rw,sync,no_subtree_check)
+    /var/www                192.168.33.30(rw,sync,fsid=0,crossmnt,no_subtree_check,no_root_squash)
 
 (The no_root_squash option makes that /var/www will be accessed as root.)
 
