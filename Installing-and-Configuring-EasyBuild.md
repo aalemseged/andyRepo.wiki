@@ -68,6 +68,10 @@ http://easybuild.readthedocs.org/en/latest/Configuration.html
 
     > eb WRF-3.6.1-foss-2015a-dmpar.eb -dr
 
+* Obtain easyconfigs from specified PR (type <type 'int'>)
+
+    > --from-pr=PR#
+
 ### Reference:
 
 http://easybuild.readthedocs.org/en/latest/Using_the_EasyBuild_command_line.html
