@@ -14,21 +14,21 @@ control repository.
 * If you want to import from your existing setup, the process could look something like
 this:
 
-[vagrant@client ~]$ cd /etc/puppetlabs/code/environments/production
+_[vagrant@client ~]$_ **cd /etc/puppetlabs/code/environments/production**
 
-[vagrant@client production]$ **git init**
+_[vagrant@client production]$_ **git init**
 
-[vagrant@client production]$ **git checkout -b production**
+_[vagrant@client production]$_ **git checkout -b production**
 
 Switched to a new branch 'production'
 
-[vagrant@client production]$ **git add environment.conf**
+_[vagrant@client production]$_ **git add environment.conf**
 
-[vagrant@client production]$ **git add Puppetfile**
+_[vagrant@client production]$_ **git add Puppetfile**
 
-[vagrant@client production]$ **git add manifests**
+_[vagrant@client production]$_ **git add manifests**
 
-[vagrant@client production]$ **git commit -m "production environment"**
+_[vagrant@client production]$_ **git commit -m "production environment"**
 
 [production (root-commit) 7204191] production environment
 
@@ -36,11 +36,11 @@ Switched to a new branch 'production'
 
 create mode 100644 environment.conf
 
-[vagrant@client production]$ **git remote add origin \**
+_[vagrant@client production]$_ **git remote add origin \**
 
 **https://github.com/example/control-repo.git**
 
-[vagrant@client production]$ **git push --set-upstream origin production**
+_[vagrant@client production]$_ **git push --set-upstream origin production**
 
 Counting objects: 3, done.
 
