@@ -27,4 +27,4 @@ _Installing ri documentation for r10k-2.2.0_
 
 _1 gem installed_
    
-[Next-Page](https://github.com/aalemseged/andyRepo/wiki/Listing-Modules-in-the-Puppetfile)
+[Listing Modules in the Puppetfile](https://github.com/aalemseged/andyRepo/wiki/Listing-Modules-in-the-Puppetfile)
