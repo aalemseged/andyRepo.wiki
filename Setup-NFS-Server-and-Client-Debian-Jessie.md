@@ -185,3 +185,9 @@ and
     192.168.33.20:/home/pclient on /mnt/nfs/home/pclient type nfs (rw,vers=4,addr=192.168.0.100,clientaddr=192.168.33.30)
     192.168.33.20:/var/www on /var/www type nfs (rw,vers=4,addr=192.168.33.20,clientaddr=192.168.33.30)
     [root@client ~]#
+
+### 7. References
+
+
+    Linux NFS: http://nfs.sourceforge.net/
+    Debian: http://www.debian.org/
