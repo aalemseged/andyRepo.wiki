@@ -52,19 +52,19 @@ http://easybuild.readthedocs.org/en/latest/Configuration.html
 * specify software name/version and toolchain to ‘eb’ command
 * commonly via name(s) of easyconfig file(s):
 
-    eb GCC-4.9.2.eb Clang-3.6.0-GCC-4.9.2.eb
+    > eb GCC-4.9.2.eb Clang-3.6.0-GCC-4.9.2.eb
 
 * or directory name(s) providing set(s) of easyconfig files:
 
-    eb $HOME/myeasyconfigs
+    > eb $HOME/myeasyconfigs
 
 * or via command line options:
 
-    eb --software-name=GCC
+    > eb --software-name=GCC
 
 * --robot/-r: dependency resolution, --debug/-d: debug logging
 
-    eb WRF-3.6.1-foss-2015a-dmpar.eb -dr
+    > eb WRF-3.6.1-foss-2015a-dmpar.eb -dr
 
 ### Reference:
 
