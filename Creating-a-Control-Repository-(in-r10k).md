@@ -54,7 +54,7 @@ Total 3 (delta 0), reused 0 (delta 0)
 
 To https://github.com/jorhett/control-repo-test.git
 
-* [new branch]
+ _[new branch]_
 
 production -> production
 
