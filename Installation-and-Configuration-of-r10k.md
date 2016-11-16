@@ -11,11 +11,11 @@ installation, which makes the following step unnecessary.
 * Create a cache directory for r10k and make it writable by the vagrant user before
 installing the r10k gem:
 
-_sudo mkdir /var/cache/r10k_
+**_sudo mkdir /var/cache/r10k_**
 
-_sudo chown vagrant /var/cache/r10k_
+**_sudo chown vagrant /var/cache/r10k_**
 
-_$ sudo gem install r10k_
+**_$ sudo gem install r10k_**
 
 _Fetching: r10k-2.2.0.gem (100%)_
 
