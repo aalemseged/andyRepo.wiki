@@ -76,6 +76,8 @@ All done! Now you are ready to build the environment modules package, which requ
 
     > make -j 4
 
+Note: if these step displays you the following error message "make: *** No targets specified and no makefile found.  Stop.", try to install tcl (sudo apt-get install tcl) and try again from the above command (./configure --prefix=$HOME/.local/environment-modules --with-tcl=$HOME/.local/Tcl/lib). After these you can proceed to the rest of the steps.
+
 5. Install:
 
     > make install
