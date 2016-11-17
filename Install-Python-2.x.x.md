@@ -4,6 +4,10 @@ Firstly make sure that you have gcc package installed on your system. Use follow
 
  > sudo yum install gcc
 
+If Debian/Ubuntu:
+
+ > sudo apt-get install gcc
+
 Step 2: Download Python 2.7
 
 Download Python using following command from python official site. You can also download latest version in place of specified below.
